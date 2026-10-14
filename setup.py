@@ -21,7 +21,7 @@ setup(
   keywords="rst restructuredtext ansi console code converter",
   url="https://github.com/Snaipe/python-rst-to-ansi",
   packages=['rst2ansi'],
-  requires=['docutils'],
+  install_requires=['docutils'],
   scripts=['bin/rst2ansi'],
   data_files=[],
   classifiers=[
